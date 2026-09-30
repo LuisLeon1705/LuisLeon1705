@@ -60,12 +60,6 @@ I build software with an emphasis on deterministic behavior, memory safety, and 
 - **Key Results**: Real-time calendar synchronization, deadline proximity clustering, and reactive state management powered by Supabase and Next.js.
 - **Technologies**: `Next.js`, `React`, `Supabase`, `PostgreSQL`, `Tailwind CSS`.
 
-### [Noir Studio 3D Interactive Portfolio](https://github.com/LuisLeon1705/luisleon1705.github.io)
-*Real-Time First-Person WebGL Workspace & 3D Environment*
-- **Architecture**: First-person navigable 3D studio portfolio built from the ground up in Three.js without external UI templates.
-- **Key Results**: Features physically based rendering (PBR), ACES Filmic tonemapping with UnrealBloom post-processing, procedural glass precipitation shaders, a physical 3D evidence board with catenary red yarn networks and curled paper geometry, and an urban city canyon exterior.
-- **Technologies**: `Three.js`, `WebGL`, `GLSL Shaders`, `Post-Processing`, `Spatial Audio`.
-
 ---
 
 ## Academic Background
