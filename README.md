@@ -25,16 +25,22 @@ I build software with an emphasis on deterministic behavior, memory safety, and 
 | **Backend & Distributed** | Axum, Tokio, Node.js, FastAPI, Laravel, RESTful APIs, Microservices, Custom Binary Protocols |
 | **Databases & Persistence** | PostgreSQL, Supabase, MySQL 8, Redis, Custom CRC32 Atomic Binary Formats (`.cthg`) |
 | **Infrastructure & Tooling** | Docker, Docker Compose, Linux / POSIX, Git Internals, Nginx, CI/CD GitHub Actions |
-| **AI & Agentic Systems** | Causal-Temporal Memory Graphs (CTHG), PyTorch, `llama.cpp`, Local LLM Quantization & Hooks |
+| **AI & Agentic Systems** | Causal-Temporal Memory Graphs (CTHG), Local LLMs (`llama.cpp`, GGUF, Ollama), Multimodal Vision, PyTorch, Tool Calling |
 
 ---
 
 ## Featured Engineering Projects
 
-### [3D-Memory (`cthg`) & 3D-Memory-Visualizer (`memviz`)](https://github.com/LuisLeon1705)
+### [Clay-Myrrh](https://github.com/LuisLeon1705/Clay-Myrrh) · [Live Demo & Web](https://luisleon1705.github.io/Clay-Myrrh/)
+*Local AI Terminal Assistant & Autonomous Project Engineering Agent*
+- **Architecture**: Autonomous terminal-based AI assistant engineered in Python for 100% offline local LLM execution via `llama-cpp-python` (GGUF) and `Ollama`. Designed as a privacy-preserving, zero-cloud alternative to Claude Code and Gemini CLI.
+- **Key Results**: Features an autonomous **Project Mode** with surgical search/replace editing, multi-turn relay pipelines for long outputs, automatic VRAM/RAM hardware profiling (`/mem`), auxiliary multimodal vision reader for documents/PDFs, and a declarative engine compiling 57 pre-tested web components (`.lai`) with ~4x token efficiency.
+- **Technologies**: `Python`, `llama.cpp (GGUF)`, `Ollama`, `Local AI`, `Multimodal Vision`, `Token Management`, `CLI Architecture`.
+
+### [3D-Memory (`cthg`)](https://github.com/LuisLeon1705/3D_Memory) & [3D-Memory-Visualizer (`memviz`)](https://github.com/LuisLeon1705/3D-Memory-Visualizer)
 *Causal-Temporal HyperGraph Memory Engine & Native 3D Constellation Explorer for Coding Agents*
-- **Architecture**: Zero-dependency Rust memory engine (`cthg-core`) and CLI (`cthg`) that replaces static `CLAUDE.md`/`AGENTS.md` files with a compact core plus spatially, temporally, and causally retrieved memories stored in an atomic CRC32-verified binary format (`.cthg`).
-- **Key Results**: Models each memory across three axes—**X** (repository path/symbol hierarchy with $\lambda^d$ inheritance), **Y** (monotonic Unix time & git branches), and **Z** (Bayesian $\text{Beta}(\alpha,\beta)$ + acyclic causal confidence $\chi \in [-1, 1]$). Includes a native WebView2 desktop visualizer (`memviz`) rendering the project memory as an interactive 3D constellation over a custom `memviz://` protocol.
+- **Architecture**: Zero-dependency Rust memory engine (`cthg-core`) and CLI (`cthg`) that replaces static `CLAUDE.md`/`AGENTS.md` files with a compact core plus spatially, temporally, and causally retrieved memories stored in an atomic CRC32-verified binary format (`.cthg`). Core repository: [`3D_Memory`](https://github.com/LuisLeon1705/3D_Memory).
+- **Key Results**: Models each memory across three axes—**X** (repository path/symbol hierarchy with $\lambda^d$ inheritance), **Y** (monotonic Unix time & git branches), and **Z** (Bayesian $\text{Beta}(\alpha,\beta)$ + acyclic causal confidence $\chi \in [-1, 1]$). Includes a companion native WebView2 desktop visualizer ([`3D-Memory-Visualizer`](https://github.com/LuisLeon1705/3D-Memory-Visualizer)) rendering the project memory as an interactive 3D constellation over a custom `memviz://` protocol.
 - **Technologies**: `Rust`, `Zero-Dependency Core`, `Binary Serialization`, `Bayesian Inference`, `tao / wry (WebView2)`, `Canvas 3D`.
 
 ### [Automated Arknights Analytical Tier List Engine](https://github.com/LuisLeon1705/Automated-Arknights-Tier-List)
@@ -66,6 +72,23 @@ I build software with an emphasis on deterministic behavior, memory safety, and 
 - **Architecture**: Interactive academic scheduling and workload-balancing web application designed to track deadlines and prevent student burnout.
 - **Key Results**: Real-time calendar synchronization, deadline proximity clustering, and reactive state management built with Next.js and Supabase.
 - **Technologies**: `Next.js`, `React`, `Supabase`, `PostgreSQL`, `Tailwind CSS`.
+
+---
+
+## Additional Open Source Repositories
+
+| Repository | Stack | Description |
+| :--- | :--- | :--- |
+| **[Gestor-de-Tareas-Rust](https://github.com/LuisLeon1705/Gestor-de-Tareas-Rust)** | `Rust` | High-efficiency concurrent task manager and CLI productivity engine. |
+| **[GoLang-TaskMaster](https://github.com/LuisLeon1705/GoLang-TaskMaster)** | `Go` | Multithreaded concurrent job dispatcher and task scheduling system. |
+| **[Sistema_Distribuido](https://github.com/LuisLeon1705/Sistema_Distribuido)** | `Vue`, `Polyglot` | Distributed architecture composed of 3 decoupled microservices in distinct backends. |
+| **[Git_Simulator_Python](https://github.com/LuisLeon1705/Git_Simulator_Python)** / **[gitsim2](https://github.com/LuisLeon1705/gitsim2)** | `Python` | Low-level Git internals emulator reproducing blob/tree hashing and commit DAGs. |
+| **[Consultas_Odontologicas](https://github.com/LuisLeon1705/Consultas_Odontologicas)** | `TypeScript` | Clinical management CRM with interactive odontograms and relational scheduling. |
+| **[Subconjuntos](https://github.com/LuisLeon1705/Subconjuntos)** | `TypeScript` | Discrete mathematics engine for subset generation and combinatorial power sets. |
+| **[DB_API_Calculo_Numerico](https://github.com/LuisLeon1705/DB_API_Calculo_Numerico)** | `Python`, `Notebook` | Database-backed numerical methods, root-finding, and polynomial interpolation API. |
+| **[Triatlon-Ujap](https://github.com/LuisLeon1705/Triatlon-Ujap)** | `JavaScript` | University sports tournament registration and live telemetry platform. |
+| **[UmaPedia](https://github.com/LuisLeon1705/UmaPedia)** | `HTML`, `JS` | Themed card collection management and authentication portal. |
+| **[Todo_Dulce_Page](https://github.com/LuisLeon1705/Todo_Dulce_Page)** | `JavaScript` | Commercial confectionery and pastry storefront platform. |
 
 ---
 
