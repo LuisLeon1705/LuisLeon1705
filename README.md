@@ -31,12 +31,6 @@ I build software with an emphasis on deterministic behavior, memory safety, and 
 
 ## Featured Engineering Projects
 
-### [Clay-Myrrh](https://github.com/LuisLeon1705/Clay-Myrrh) · [Live Demo & Web](https://luisleon1705.github.io/Clay-Myrrh/)
-*Local AI Terminal Assistant & Autonomous Project Engineering Agent*
-- **Architecture**: Autonomous terminal-based AI assistant engineered in Python for 100% offline local LLM execution via `llama-cpp-python` (GGUF) and `Ollama`. Designed as a privacy-preserving, zero-cloud alternative to Claude Code and Gemini CLI.
-- **Key Results**: Features an autonomous **Project Mode** with surgical search/replace editing, multi-turn relay pipelines for long outputs, automatic VRAM/RAM hardware profiling (`/mem`), auxiliary multimodal vision reader for documents/PDFs, and a declarative engine compiling 57 pre-tested web components (`.lai`) with ~4x token efficiency.
-- **Technologies**: `Python`, `llama.cpp (GGUF)`, `Ollama`, `Local AI`, `Multimodal Vision`, `Token Management`, `CLI Architecture`.
-
 ### [3D-Memory (`cthg`)](https://github.com/LuisLeon1705/3D_Memory) & [3D-Memory-Visualizer (`memviz`)](https://github.com/LuisLeon1705/3D-Memory-Visualizer)
 *Causal-Temporal HyperGraph Memory Engine & Native 3D Constellation Explorer for Coding Agents*
 - **Architecture**: Zero-dependency Rust memory engine (`cthg-core`) and CLI (`cthg`) that replaces static `CLAUDE.md`/`AGENTS.md` files with a compact core plus spatially, temporally, and causally retrieved memories stored in an atomic CRC32-verified binary format (`.cthg`). Core repository: [`3D_Memory`](https://github.com/LuisLeon1705/3D_Memory).
